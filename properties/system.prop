@@ -1,2 +1,2 @@
 # Tell SurfaceFlinger to prioritize GPU clocks when rendering native blurs
-ro.sf.blurs_are_expensive=1
+ro.sf.blurs_are_expensive=0
