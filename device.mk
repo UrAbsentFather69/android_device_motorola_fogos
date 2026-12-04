@@ -1,7 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
 
 # Soong namespaces: keep board modules ahead of inherited common modules.
-PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH) \
+    hardware/qcom-caf/fogos-legacy-audio
 
 # Select the board power profile before the inherited common default.
 PRODUCT_COPY_FILES += \
