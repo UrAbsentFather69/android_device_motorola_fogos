@@ -4,4 +4,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/aospa_fogos.mk
 
 COMMON_LUNCH_CHOICES := \
-    aospa_fogos-cp2a-userdebug
+    aospa_fogos-user \
+    aospa_fogos-userdebug \
+    aospa_fogos-eng
